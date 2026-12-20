@@ -1,0 +1,24 @@
+name: Update Blog Posts
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # Every 6 hours
+  workflow_dispatch:
+
+jobs:
+  update-readme-with-blog:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+      
+      - name: Pull blog posts from dev.to
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://dev.to/feed/gema72918"
+          max_post_count: 5
+          committer_username: "gema72918-pixel"
+          committer_email: "gema72918@gmail.com"
+          commit_message: "📝 Updated with latest blog posts"
+          template: "- 📝 [$title]($url)"
