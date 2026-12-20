@@ -37,7 +37,7 @@ const gema = {
     nama: "Gema",
     sekolah: "SMKN 1 Cianjur",
     kelas: "X PPLG 3 (Pengembangan Perangkat Lunak dan Gim)",
-    lokasi: "Cianjur, Jawa Barat 🇮🇩",
+    lokasi: "Cianjur, Jawa Barat",
     email: "gema72918@gmail.com",
     
     sedangBelajar: {
@@ -48,10 +48,10 @@ const gema = {
     },
     
     fokusSekarang: [
-        "📚 Belajar pemrograman web dari dasar",
-        "📱 Eksplorasi Flutter untuk aplikasi mobile",
-        "🗄️ Memahami database dan SQL",
-        "🔧 Praktek membuat project nyata"
+        "Belajar pemrograman web dari dasar",
+        "Eksplorasi Flutter untuk aplikasi mobile",
+        "Memahami database dan SQL",
+        "Praktek membuat project nyata"
     ],
     
     projects: {
@@ -62,13 +62,13 @@ const gema = {
     },
     
     hobi: [
-        "💻 Ngoding sambil belajar",
-        "🎮 Main game",
-        "📖 Baca tutorial coding",
-        "🎵 Dengerin musik"
+        "Ngoding sambil belajar",
+        "Main game",
+        "Baca tutorial coding",
+        "Dengerin musik"
     ],
     
-    quote: "Belajar coding satu langkah setiap hari! 🚀"
+    quote: "Belajar coding satu langkah setiap hari!"
 };
 ```
 
