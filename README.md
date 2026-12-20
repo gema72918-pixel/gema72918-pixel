@@ -1,30 +1,28 @@
 <div align="center">
   
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=GEMA&fontSize=90&fontAlignY=35&animation=twinkling&fontColor=fff&desc=Backend%20Engineer%20%7C%20Database%20Architect%20%7C%20System%20Builder&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=GEMA&fontSize=90&fontAlignY=35&animation=twinkling&fontColor=fff&desc=Pelajar%20SMKN%201%20Cianjur%20%7C%20Web%20%26%20Mobile%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
-<!-- Typing SVG with Multiple Lines -->
+<!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=true&random=false&width=800&height=100&lines=Backend+Engineer+%7C+Database+Architect;Building+Scalable+Systems+%26+APIs;PHP+%E2%80%A2+Laravel+%E2%80%A2+Flutter+%E2%80%A2+MySQL" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=true&random=false&width=800&height=100&lines=Pelajar+X+PPLG+3+SMKN+1+Cianjur;Sedang+Belajar+Web+%26+Mobile+Dev;PHP+%E2%80%A2+JavaScript+%E2%80%A2+Flutter+%E2%80%A2+Laravel" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Enhanced Badges Row -->
 <p>
-  <img src="https://img.shields.io/badge/status-building_systems-2ea043?style=for-the-badge&labelColor=161b22&logo=statuspal&logoColor=white" alt="Status" />
-  <img src="https://img.shields.io/badge/focus-backend_%26_data-58a6ff?style=for-the-badge&labelColor=161b22&logo=databricks&logoColor=white" alt="Focus" />
+  <img src="https://img.shields.io/badge/status-learning_%26_building-2ea043?style=for-the-badge&labelColor=161b22&logo=bookstack&logoColor=white" alt="Status" />
+  <img src="https://img.shields.io/badge/focus-web_%26_mobile-58a6ff?style=for-the-badge&labelColor=161b22&logo=code&logoColor=white" alt="Focus" />
   <img src="https://komarev.com/ghpvc/?username=gema72918-pixel&label=PROFILE+VIEWS&color=8b949e&style=for-the-badge&labelColor=161b22" alt="Views" />
   <img src="https://img.shields.io/github/followers/gema72918-pixel?label=Followers&style=for-the-badge&color=1f6feb&labelColor=161b22&logo=github&logoColor=white" alt="Followers" />
 </p>
 
-<!-- Social Links with Icons -->
+<!-- Social Links -->
 <p>
   <a href="https://github.com/gema72918-pixel"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="mailto:gema72918@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/gema72918"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://twitter.com/gema72918"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://dev.to/gema72918"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/></a>
+  <a href="https://gem-portofolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
 </p>
 
 <!-- Animated Separator -->
@@ -32,57 +30,45 @@
 
 </div>
 
-## 🎯 About Me
+## 👋 Tentang Saya
 
-```typescript
+```javascript
 const gema = {
-    pronouns: "he" | "him",
-    location: "Indonesia 🇮🇩",
-    timezone: "Asia/Jakarta (GMT+7)",
-    role: "Full Stack Developer",
+    nama: "Gema",
+    sekolah: "SMKN 1 Cianjur",
+    kelas: "X PPLG 3 (Pengembangan Perangkat Lunak dan Gim)",
+    lokasi: "Cianjur, Jawa Barat 🇮🇩",
+    email: "gema72918@gmail.com",
     
-    code: {
-        backend: ["PHP", "Laravel", "Node.js", "Python", "Java"],
-        frontend: ["JavaScript", "TypeScript", "React", "Vue.js"],
+    sedangBelajar: {
+        web: ["HTML", "CSS", "JavaScript", "PHP", "Laravel"],
         mobile: ["Flutter", "Dart"],
-        database: ["MySQL", "PostgreSQL", "MongoDB", "Redis"],
-        tools: ["Git", "Docker", "Nginx", "Postman", "VS Code"]
+        database: ["MySQL"],
+        tools: ["Git", "VS Code", "Postman"]
     },
     
-    architecture: {
-        primary: ["Backend Engineering", "RESTful API Design", "Database Architecture"],
-        secondary: ["Cross-Platform Mobile", "Microservices", "System Design"],
-        expertise: ["Laravel Ecosystem", "Flutter Development", "SQL Optimization"]
-    },
-    
-    currently: {
-        learning: ["Advanced SQL Optimization", "Microservices Patterns", "Docker & Kubernetes"],
-        building: ["Scalable REST APIs", "Flutter Mobile Apps", "Database Systems"],
-        reading: ["Clean Architecture", "Database Internals", "System Design Interview"],
-        exploring: ["GraphQL", "Event-Driven Architecture", "Cloud Infrastructure"]
-    },
-    
-    principles: [
-        "🎯 Maintainability over cleverness",
-        "🗄️ Strict schema design & normalization",
-        "🔧 Clean separation of concerns",
-        "⚡ Performance through proper indexing",
-        "🔒 Security by default",
-        "📐 SOLID principles & design patterns"
+    fokusSekarang: [
+        "📚 Belajar pemrograman web dari dasar",
+        "📱 Eksplorasi Flutter untuk aplikasi mobile",
+        "🗄️ Memahami database dan SQL",
+        "🔧 Praktek membuat project nyata"
     ],
     
-    workingOn: {
-        personalProjects: ["API Gateway", "Database Migration Tool", "Flutter UI Kit"],
-        openSource: "Contributing to Laravel & Flutter communities",
-        learning: "System design and scalability patterns"
+    projects: {
+        total: 15,
+        public: 11,
+        private: 4,
+        highlight: ["CRUD App", "Buku Tamu", "Website Portfolio"]
     },
     
-    askMeAbout: [
-        "Backend Architecture", "Laravel Best Practices", "Flutter Development",
-        "MySQL Optimization", "API Design", "Database Modeling", "System Design"
+    hobi: [
+        "💻 Ngoding sambil belajar",
+        "🎮 Main game",
+        "📖 Baca tutorial coding",
+        "🎵 Dengerin musik"
     ],
     
-    funFact: "I normalize databases for fun and get excited about proper indexing 🗄️⚡"
+    quote: "Belajar coding satu langkah setiap hari! 🚀"
 };
 ```
 
@@ -93,38 +79,28 @@ const gema = {
 
 </div>
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack yang Sedang Dipelajari
 
 <div align="center">
 
-### **Core Languages**
+### **Bahasa Pemrograman**
 <p>
-  <img src="https://skillicons.dev/icons?i=php,dart,javascript,typescript,python,java,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=php,js,html,css,dart,python&theme=dark" />
 </p>
 
-### **Backend Frameworks & Tools**
+### **Framework & Library**
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,flask,django,spring,fastapi,graphql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,bootstrap,tailwind&theme=dark" />
 </p>
 
-### **Frontend & Mobile**
+### **Database**
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,react,vue,nextjs,nuxt,tailwind,bootstrap,sass&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
 </p>
 
-### **Databases & Caching**
+### **Tools & Platform**
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,redis,sqlite,prisma,supabase&theme=dark" />
-</p>
-
-### **DevOps & Cloud**
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,gitlab,aws,gcp&theme=dark" />
-</p>
-
-### **Development Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,postman,figma,notion,linux,bash,vim,androidstudio&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify,figma&theme=dark" />
 </p>
 
 </div>
@@ -136,13 +112,13 @@ const gema = {
 
 </div>
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<!-- GitHub Stats Card with Custom Theme -->
+<!-- GitHub Stats Card -->
 <a href="https://github.com/gema72918-pixel">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gema72918-pixel&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff&include_all_commits=true&count_private=true&rank_icon=github"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gema72918-pixel&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff&include_all_commits=true&count_private=true"/>
 </a>
 
 <!-- GitHub Streak Stats -->
@@ -156,12 +132,12 @@ const gema = {
 
 <!-- Most Used Languages -->
 <a href="https://github.com/gema72918-pixel">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gema72918-pixel&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=10&card_width=445"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gema72918-pixel&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8&card_width=445"/>
 </a>
 
-<!-- Wakatime Stats -->
+<!-- Profile Summary -->
 <a href="https://github.com/gema72918-pixel">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/wakatime?username=gema72918&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&layout=compact"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/wakatime?username=gema72918&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&layout=compact&custom_title=Waktu+Coding"/>
 </a>
 
 </div>
@@ -170,7 +146,7 @@ const gema = {
 
 <!-- GitHub Activity Graph -->
 <a href="https://github.com/gema72918-pixel">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gema72918-pixel&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&custom_title=Contribution%20Activity%20Graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gema72918-pixel&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&custom_title=Grafik+Kontribusi" width="100%"/>
 </a>
 
 </div>
@@ -182,11 +158,10 @@ const gema = {
 
 </div>
 
-## 🏆 GitHub Achievements
+## 🏆 GitHub Trophies
 
 <div align="center">
   
-<!-- GitHub Trophies -->
 <a href="https://github.com/gema72918-pixel">
   <img src="https://github-profile-trophy.vercel.app/?username=gema72918-pixel&theme=nord&no-frame=true&no-bg=true&row=1&column=7&margin-w=15&margin-h=15" width="100%"/>
 </a>
@@ -223,7 +198,7 @@ const gema = {
 
 <div align="center">
 
-<!-- 3D Contribution Calendar -->
+<!-- Contribution Calendar -->
 <a href="https://github.com/gema72918-pixel">
   <img src="https://ghchart.rshah.org/58a6ff/gema72918-pixel" width="100%"/>
 </a>
@@ -250,62 +225,57 @@ const gema = {
 
 </div>
 
-## 💼 What I'm Working On
+## 💼 Projects & Learning Journey
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔧 Backend Engineering
-- 🚀 Building **scalable REST APIs** with Laravel
-- 🔐 Implementing **JWT authentication** & authorization
-- 🏗️ Designing **microservices** architecture
-- 📝 Creating **API documentation** with OpenAPI/Swagger
-- 🗄️ Database **migration** & seeding strategies
-- ⚡ **Performance optimization** & caching with Redis
-- 🔒 **Security best practices** & input validation
-- 📊 **Monitoring & logging** with ELK stack
+### 🌐 Web Development
+- **CRUD App** - Aplikasi CRUD dengan Laravel
+- **Buku Tamu** - Sistem buku tamu digital
+- **Website Portfolio** - Personal website project
+- **PHP Practice** - Latihan PHP dasar
+- **JavaScript Exercises** - Latihan algoritma JS
+
+**Tech:** PHP, Laravel, MySQL, HTML, CSS, JavaScript
 
 </td>
 <td width="50%" valign="top">
 
-### 📱 Cross-Platform Development
-- 📲 Developing **Flutter** mobile applications
-- 🎨 Implementing **clean architecture** patterns
-- 🔄 **State management** with Riverpod/Bloc/Provider
-- 🎭 Creating **responsive** & adaptive UI/UX
-- 🌐 Integrating **REST APIs** with Dio/http
-- 💾 Building **offline-first** apps with local storage
-- 🧪 Writing **unit & widget tests**
-- 🚀 **CI/CD pipelines** for app deployment
+### 📱 Mobile Development
+- **Flutter Apps** - Eksplorasi Flutter
+- **Somting** - Project mobile sedang dikembangkan
+
+**Tech:** Flutter, Dart
+
+<br/><br/>
+
+### 🎓 Learning Resources
+- Praktek coding di sekolah
+- Tutorial online & dokumentasi
+- Project latihan pribadi
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🗄️ Database Engineering
-- 📐 Designing **normalized** database schemas
-- ⚡ **Query optimization** & indexing strategies
-- 🔄 Implementing **database migrations** safely
-- 📊 Creating **stored procedures** & triggers
-- 💾 **Backup** & disaster recovery planning
-- 🔍 **Query profiling** & performance tuning
-- 🏗️ **Sharding** & replication strategies
-- 📈 **Monitoring** database health & metrics
+### 🗄️ Database & Backend
+- Belajar **MySQL** query & design
+- **CRUD operations** dengan PHP
+- Database modeling dasar
+- **Laravel** framework exploration
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 Learning & Innovation
-- 🎯 Advanced **SQL optimization** techniques
-- 🐳 **Docker** containerization & orchestration
-- ☸️ **Kubernetes** for container management
-- 🔥 **Redis** caching & pub/sub patterns
-- 📡 **GraphQL** API development
-- 🎪 **Event-driven** architecture patterns
-- ☁️ **AWS/GCP** cloud infrastructure
-- 🧪 **TDD/BDD** methodologies
+### 🎯 Current Focus (2026)
+- 📚 Memperdalam **PHP & Laravel**
+- 📱 Belajar **Flutter** lebih serius
+- 🗄️ Memahami **database design**
+- 🔧 Bikin lebih banyak **project nyata**
+- 🎨 Improve **UI/UX skills**
 
 </td>
 </tr>
@@ -318,78 +288,45 @@ const gema = {
 
 </div>
 
-## 🎨 Architecture & Design Philosophy
+## 🎨 Learning Path & Progress
 
 <div align="center">
 
 ```mermaid
 mindmap
-  root((Software Engineering))
-    Backend Architecture
-      RESTful API Design
-        Resource Naming
-        HTTP Methods
-        Status Codes
-        Versioning
-      Authentication & Security
-        JWT Tokens
-        OAuth 2.0
-        RBAC
-        Input Validation
-      Performance
-        Caching Strategies
+  root((Perjalanan<br/>Belajar))
+    Web Development
+      Frontend
+        HTML & CSS
+        JavaScript
+        Bootstrap & Tailwind
+      Backend
+        PHP Dasar
+        Laravel Framework
+        RESTful API
+      Database
+        MySQL
+        CRUD Operations
         Query Optimization
-        Load Balancing
-        Rate Limiting
-    Database Design
-      Schema Modeling
-        Normalization
-        Relationships
-        Constraints
-        Indexing
-      Query Optimization
-        Query Profiling
-        Index Strategies
-        JOIN Optimization
-        N+1 Problem
-      Data Integrity
-        ACID Properties
-        Transactions
-        Referential Integrity
-        Data Validation
-    Clean Architecture
-      SOLID Principles
-        Single Responsibility
-        Open-Closed
-        Liskov Substitution
-        Interface Segregation
-        Dependency Inversion
-      Design Patterns
-        Repository Pattern
-        Service Layer
-        Factory Pattern
-        Observer Pattern
-      Code Quality
-        Readable Code
-        DRY Principle
-        KISS Principle
-        YAGNI Principle
     Mobile Development
-      Cross-Platform
-        Flutter Framework
+      Flutter
         Dart Language
-        Widget Tree
-        Hot Reload
-      State Management
-        Riverpod
-        Bloc Pattern
-        Provider
-        GetX
-      API Integration
-        HTTP Clients
-        Error Handling
-        Offline Support
-        Data Persistence
+        Widget Building
+        State Management
+      App Development
+        UI/UX Design
+        API Integration
+        Local Storage
+    Tools & Workflow
+      Version Control
+        Git Basics
+        GitHub
+      Code Editor
+        VS Code
+        Extensions
+      Testing
+        Postman API
+        Browser DevTools
 ```
 
 </div>
@@ -401,101 +338,42 @@ mindmap
 
 </div>
 
-## 📚 Core Principles & Best Practices
-
-<div align="center">
-
-| Category | Principle | Implementation |
-|----------|-----------|----------------|
-| **🎯 Code Quality** | Simplicity First | Write code that humans can understand, not just machines |
-| **🔧 Maintainability** | Long-term Thinking | Build systems that last, scale, and are easy to modify |
-| **🗄️ Data Integrity** | Schema Excellence | Never compromise on database design and normalization |
-| **📐 Architecture** | Clean Boundaries | Separate concerns, decouple dependencies, use interfaces |
-| **⚡ Performance** | Optimize Right | Performance through proper structure, not premature hacks |
-| **🔒 Security** | Defense in Depth | Input validation, sanitization, authentication, authorization |
-| **🧪 Testing** | Test-Driven | Write tests first, ensure coverage, catch bugs early |
-| **📖 Documentation** | Code as Docs | Self-documenting code with meaningful names and comments |
-| **🔄 Version Control** | Git Flow | Meaningful commits, feature branches, pull requests |
-| **🚀 Deployment** | CI/CD Pipeline | Automated testing, building, and deployment processes |
-
-</div>
-
-<div align="center">
-
-<!-- Animated Separator -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-</div>
-
-## 🎓 Skills & Expertise
+## 📚 Skill Progress
 
 <details open>
-<summary><b>🔧 Backend Development (Expert)</b></summary>
+<summary><b>🌐 Web Development</b></summary>
 <br>
 
-| Skill | Level | Technologies |
-|-------|-------|-------------|
-| PHP & Laravel | ⭐⭐⭐⭐⭐ | Laravel 10/11, Eloquent ORM, Artisan, Composer |
-| RESTful APIs | ⭐⭐⭐⭐⭐ | REST Principles, OpenAPI, Postman, Swagger |
-| Node.js | ⭐⭐⭐⭐ | Express.js, NestJS, TypeScript |
-| Python | ⭐⭐⭐⭐ | Flask, FastAPI, Django |
-| Authentication | ⭐⭐⭐⭐⭐ | JWT, OAuth 2.0, Sanctum, Passport |
+| Skill | Progress | Status |
+|-------|----------|--------|
+| HTML & CSS | ![80%](https://progress-bar.dev/80/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Menguasai dasar, terus latihan |
+| JavaScript | ![60%](https://progress-bar.dev/60/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Belajar algoritma & DOM |
+| PHP | ![70%](https://progress-bar.dev/70/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Dasar solid, lanjut OOP |
+| Laravel | ![50%](https://progress-bar.dev/50/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Sedang eksplorasi framework |
+| MySQL | ![65%](https://progress-bar.dev/65/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | CRUD & query dasar ok |
 
 </details>
 
 <details open>
-<summary><b>🗄️ Database Engineering (Expert)</b></summary>
+<summary><b>📱 Mobile Development</b></summary>
 <br>
 
-| Skill | Level | Technologies |
-|-------|-------|-------------|
-| MySQL | ⭐⭐⭐⭐⭐ | Query Optimization, Indexing, Stored Procedures |
-| PostgreSQL | ⭐⭐⭐⭐ | Advanced Features, JSON Support, Extensions |
-| Database Design | ⭐⭐⭐⭐⭐ | Normalization, ER Diagrams, Schema Modeling |
-| Redis | ⭐⭐⭐⭐ | Caching, Pub/Sub, Session Management |
-| MongoDB | ⭐⭐⭐ | NoSQL, Document Store, Aggregation |
-
-</details>
-
-<details open>
-<summary><b>📱 Mobile Development (Advanced)</b></summary>
-<br>
-
-| Skill | Level | Technologies |
-|-------|-------|-------------|
-| Flutter | ⭐⭐⭐⭐⭐ | Widgets, Material Design, Cupertino |
-| Dart | ⭐⭐⭐⭐⭐ | Null Safety, Async/Await, Streams |
-| State Management | ⭐⭐⭐⭐ | Riverpod, Bloc, Provider, GetX |
-| API Integration | ⭐⭐⭐⭐⭐ | Dio, HTTP, REST, GraphQL |
-| Local Storage | ⭐⭐⭐⭐ | Hive, SQLite, SharedPreferences |
+| Skill | Progress | Status |
+|-------|----------|--------|
+| Flutter | ![45%](https://progress-bar.dev/45/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Masih belajar widget & layout |
+| Dart | ![50%](https://progress-bar.dev/50/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Paham dasar, lanjut async |
 
 </details>
 
 <details>
-<summary><b>🌐 Frontend Development (Intermediate)</b></summary>
+<summary><b>🛠️ Tools & Others</b></summary>
 <br>
 
-| Skill | Level | Technologies |
-|-------|-------|-------------|
-| JavaScript | ⭐⭐⭐⭐ | ES6+, TypeScript, Modern JS |
-| React | ⭐⭐⭐⭐ | Hooks, Context, React Router |
-| Vue.js | ⭐⭐⭐ | Composition API, Vuex, Vue Router |
-| Tailwind CSS | ⭐⭐⭐⭐ | Utility-First, Responsive Design |
-| HTML/CSS | ⭐⭐⭐⭐ | Semantic HTML, Flexbox, Grid |
-
-</details>
-
-<details>
-<summary><b>🛠️ DevOps & Tools (Intermediate)</b></summary>
-<br>
-
-| Skill | Level | Technologies |
-|-------|-------|-------------|
-| Git & GitHub | ⭐⭐⭐⭐⭐ | Version Control, Branching, PR Reviews |
-| Docker | ⭐⭐⭐⭐ | Containerization, Dockerfile, Compose |
-| Linux | ⭐⭐⭐⭐ | Ubuntu, Bash, Server Management |
-| Nginx | ⭐⭐⭐⭐ | Web Server, Reverse Proxy, SSL |
-| CI/CD | ⭐⭐⭐ | GitHub Actions, GitLab CI, Jenkins |
+| Skill | Progress | Status |
+|-------|----------|--------|
+| Git & GitHub | ![75%](https://progress-bar.dev/75/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Paham basic workflow |
+| VS Code | ![85%](https://progress-bar.dev/85/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Daily driver, lancar |
+| Postman | ![55%](https://progress-bar.dev/55/?scale=100&title=Progress&width=200&color=58a6ff&suffix=%) | Testing API dasar |
 
 </details>
 
@@ -506,24 +384,24 @@ mindmap
 
 </div>
 
-## 🌟 Featured Projects
+## 🌟 Featured Repositories
 
 <div align="center">
 
-<a href="https://github.com/gema72918-pixel">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gema72918-pixel&repo=laravel-api-starter&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
+<a href="https://github.com/gema72918-pixel/crud-app">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gema72918-pixel&repo=crud-app&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
 </a>
 
-<a href="https://github.com/gema72918-pixel">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gema72918-pixel&repo=flutter-clean-architecture&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
+<a href="https://github.com/gema72918-pixel/buku-tamu">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gema72918-pixel&repo=buku-tamu&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
 </a>
 
-<a href="https://github.com/gema72918-pixel">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gema72918-pixel&repo=database-migration-tool&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
+<a href="https://github.com/gema72918-pixel/website">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gema72918-pixel&repo=website&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
 </a>
 
-<a href="https://github.com/gema72918-pixel">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gema72918-pixel&repo=rest-api-gateway&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
+<a href="https://github.com/gema72918-pixel/javascript-exercise">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gema72918-pixel&repo=javascript-exercise&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
 </a>
 
 </div>
@@ -535,7 +413,7 @@ mindmap
 
 </div>
 
-## 💬 Get In Touch
+## 💬 Mari Terhubung!
 
 <div align="center">
 
@@ -543,35 +421,35 @@ mindmap
 <tr>
 <td align="center" width="33%">
 
-### 🚀 Let's Collaborate
+### 🤝 Kolaborasi
 
-Got a project idea?<br/>
-Need backend expertise?<br/>
-Want to build something awesome?
+Punya ide project?<br/>
+Mau belajar bareng?<br/>
+Butuh bantuan coding?
 
-**I'm always open to new opportunities!**
+**Yuk ngobrol!**
 
 </td>
 <td align="center" width="34%">
 
-### 🤝 Open Source
+### 📚 Sharing
 
-I believe in giving back to<br/>
-the community and learning<br/>
-together through collaboration.
+Sesama pelajar PPLG,<br/>
+yuk saling berbagi ilmu<br/>
+dan pengalaman coding!
 
-**Let's build amazing things!**
+**Mari belajar bersama!**
 
 </td>
 <td align="center" width="33%">
 
-### 📖 Knowledge Sharing
+### 🚀 Berkembang
 
-Passionate about sharing<br/>
-insights on backend systems,<br/>
-databases, and architecture.
+Terus belajar,<br/>
+terus berkembang,<br/>
+satu project setiap waktu!
 
-**Let's grow together!**
+**Keep coding!**
 
 </td>
 </tr>
@@ -579,56 +457,29 @@ databases, and architecture.
 
 ---
 
-### 📫 Contact Me
+### 📫 Kontak
 
 <p>
   <a href="mailto:gema72918@gmail.com">
     <img src="https://img.shields.io/badge/-gema72918@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/gema72918">
-    <img src="https://img.shields.io/badge/-gema72918-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://github.com/gema72918-pixel">
+    <img src="https://img.shields.io/badge/-gema72918--pixel-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://twitter.com/gema72918">
-    <img src="https://img.shields.io/badge/-@gema72918-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-  </a>
-  <a href="https://dev.to/gema72918">
-    <img src="https://img.shields.io/badge/-@gema72918-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/>
+  <a href="https://gem-portofolio.netlify.app">
+    <img src="https://img.shields.io/badge/-Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-### 🎯 Quick Links
+### 🎯 Quick Stats
 
 <p>
-  <a href="https://github.com/gema72918-pixel?tab=repositories">
-    <img src="https://img.shields.io/badge/📦_My_Repositories-161b22?style=for-the-badge"/>
-  </a>
-  <a href="https://github.com/gema72918-pixel?tab=stars">
-    <img src="https://img.shields.io/badge/⭐_Starred_Repos-161b22?style=for-the-badge"/>
-  </a>
-  <a href="https://github.com/gema72918-pixel?tab=followers">
-    <img src="https://img.shields.io/badge/👥_Followers-161b22?style=for-the-badge"/>
-  </a>
-  <a href="https://github.com/gema72918-pixel?tab=following">
-    <img src="https://img.shields.io/badge/👤_Following-161b22?style=for-the-badge"/>
-  </a>
-</p>
-
----
-
-### ☕ Support My Work
-
-<p>
-  <a href="https://www.buymeacoffee.com/gema72918">
-    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/>
-  </a>
-  <a href="https://ko-fi.com/gema72918">
-    <img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white"/>
-  </a>
-  <a href="https://github.com/sponsors/gema72918-pixel">
-    <img src="https://img.shields.io/badge/GitHub_Sponsors-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <img src="https://img.shields.io/badge/📦_Repositories-15-161b22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🎓_Sekolah-SMKN_1_Cianjur-161b22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/📚_Jurusan-PPLG-161b22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/💻_Status-Learning-161b22?style=for-the-badge"/>
 </p>
 
 </div>
@@ -640,7 +491,7 @@ databases, and architecture.
 
 </div>
 
-## 💭 Random Dev Quote
+## 💭 Quote of the Day
 
 <div align="center">
 
@@ -655,51 +506,11 @@ databases, and architecture.
 
 </div>
 
-## 🎵 Spotify Playing
-
-<div align="center">
-
-<a href="https://spotify-github-profile.vercel.app/api/view?uid=31lf2wd6a2biij62ybqbhxqrqk6y&redirect=true">
-  <img src="https://spotify-github-profile.vercel.app/api/view?uid=31lf2wd6a2biij62ybqbhxqrqk6y&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=false" alt="Spotify Now Playing" />
-</a>
-
-</div>
-
-<div align="center">
-
-<!-- Animated Separator -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-</div>
-
-## 📝 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- 🚀 Building Scalable REST APIs with Laravel
-- 🗄️ Database Optimization: A Deep Dive into Indexing
-- 📱 Flutter State Management: Riverpod vs Bloc
-- 🔒 Implementing JWT Authentication in Laravel
-- ⚡ Redis Caching Strategies for High-Traffic Apps
-<!-- BLOG-POST-LIST:END -->
-
-<div align="center">
-
-➡️ [Read more blog posts...](https://dev.to/gema72918)
-
-<!-- Animated Separator -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-</div>
-
-## 📊 Weekly Development Breakdown
+## 📊 Detailed Stats
 
 <!--START_SECTION:waka-->
 ```text
-PHP           12 hrs 35 mins  ████████████░░░░░░░░░   48.2%
-Dart          8 hrs 15 mins   ████████░░░░░░░░░░░░░   31.6%
-JavaScript    3 hrs 20 mins   ███░░░░░░░░░░░░░░░░░░   12.8%
-SQL           1 hr 30 mins    █░░░░░░░░░░░░░░░░░░░░    5.7%
-Other         25 mins         ░░░░░░░░░░░░░░░░░░░░░    1.7%
+Masih setup Wakatime untuk tracking waktu coding...
 ```
 <!--END_SECTION:waka-->
 
@@ -712,13 +523,13 @@ Other         25 mins         ░░░░░░░░░░░░░░░░�
 
 <div align="center">
 
-### 💡 "The only way to do great work is to love what you do" - Steve Jobs
+### 💡 "Belajar coding itu seperti main game - satu level setiap hari!"
 
-### 🚀 Build systems that matter, write code that lasts
+### 🚀 Terus belajar, terus berkembang, terus ngoding!
 
 <br/>
 
-**Thanks for visiting! Let's connect and build something amazing together! 🚀**
+**Thanks udah mampir! Yuk connect dan belajar bareng! 🎓💻**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
