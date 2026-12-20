@@ -464,7 +464,7 @@ satu project setiap waktu!
     <img src="https://img.shields.io/badge/-gema72918@gmail.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/>
   </a>
   <a href="https://github.com/gema72918-pixel">
-    <img src="https://img.shields.io/badge/-gema72918--pixel-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
+    <img src="https://img.shields.io/badge/-gema72918_pixel-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
   </a>
   <a href="https://gem-portofolio.netlify.app">
     <img src="https://img.shields.io/badge/-Portfolio-00C7B7?style=for-the-badge&amp;logo=netlify&amp;logoColor=white"/>
